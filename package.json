@@ -1,5 +1,5 @@
 {
-  "name": "ancient-granule",
+  "name": "request-dumper",
   "module": "index.ts",
   "type": "module",
   "private": true,
